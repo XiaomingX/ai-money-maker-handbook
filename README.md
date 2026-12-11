@@ -2,7 +2,6 @@
 
 🌐 **中文** | [English](README_en.md) | [日本語](README_jp.md) | [한국어](README_kr.md) | [Tiếng Việt](README_vi.md)
 
-
 ## 贡献方式
 欢迎大家贡献关于使用AI赚钱的案例，包括文章、网站、博客、推文等。
 ## 贡献方法
