@@ -17,6 +17,8 @@
 ## 常用资源清单
 🌍 [跨境出海技术栈](https://github.com/XiaomingX/indie-hacker-tools-plus)
 
+📦 [首码集市 vgirl.online：首码项目状态清单（正常/降量/跑路标注，避雷存档）+ 网创资料库（看广告免费解锁网盘地址）](https://vgirl.online/)
+
 🤖 [AI搞钱原则手册](https://github.com/XiaomingX/ai-money-maker-handbook)
 
 🛠️ [构建你自己的X](https://github.com/XiaomingX/build-your-own-xxx)
