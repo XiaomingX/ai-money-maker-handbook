@@ -14,10 +14,10 @@ This is a collection of methods, tools, and platforms for making extra income us
 Social media traffic is the most accessible path for using AI in side hustles today.
 
 # Programmer's Side Hustle Handbook Series Summary
-1. [Chapter 443: Building AI-Assisted Image/Text Creation Tools for Subscription Fees](程序员的副业赚钱宝典/ch0443.md)
-2. [Chapter 444: Earning Service Fees by Installing OpenClaw and Claude Code for Clients](程序员的副业赚钱宝典/ch0444.md)
-3. [Chapter 445: Earning Commissions by Building Overseas Freight Forwarding Websites](程序员的副业赚钱宝典/ch0445.md)
-4. [Chapter 446: Earning High Commissions by Integrating Overseas Ad APIs via Agents](程序员的副业赚钱宝典/ch0446.md)
+1. [Chapter 443: Building AI-Assisted Image/Text Creation Tools for Subscription Fees](cam-nang-kiem-tien-nghe-phu/ch0443.md)
+2. [Chapter 444: Earning Service Fees by Installing OpenClaw and Claude Code for Clients](cam-nang-kiem-tien-nghe-phu/ch0444.md)
+3. [Chapter 445: Earning Commissions by Building Overseas Freight Forwarding Websites](cam-nang-kiem-tien-nghe-phu/ch0445.md)
+4. [Chapter 446: Earning High Commissions by Integrating Overseas Ad APIs via Agents](cam-nang-kiem-tien-nghe-phu/ch0446.md)
 ## AI Technology-Based Money-Making Ideas
 ### Insights on Making Money with Technology
 - **Focus on Niches, Not Platforms**: Focusing on a specific niche is easier than creating a general-purpose platform.

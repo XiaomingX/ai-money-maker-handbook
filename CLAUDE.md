@@ -1,115 +1,110 @@
 # CLAUDE.md
 
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+Tệp này hướng dẫn Claude Code (claude.ai/code) khi làm việc với nội dung trong kho lưu trữ này.
 
-## Repository Overview
+## Tổng quan về kho lưu trữ
 
-This is **AI Money Maker Handbook (兼职赚钱方案博物馆)** - a Chinese-language content repository focused on AI-powered side hustles and entrepreneurship guidance for programmers and early-stage founders.
+Đây là **Cẩm nang kiếm tiền với AI** bản tiếng Việt, dịch từ nguyên bản tiếng Trung. Khi cập nhật, giữ nguyên bối cảnh thị trường, số liệu và đơn vị tiền tệ của bản gốc.
 
-### Content Structure
+### Cấu trúc nội dung
 
-The repository contains two main content directories:
+Kho lưu trữ có hai thư mục nội dung chính:
 
-1. **程序员的副业赚钱宝典** (Programmer's Side Hustle Handbook)
-   - 425 chapters (ch0001.md - ch0425.md)
-   - Practical guides for programmers to monetize their technical skills
-   - Focus on actionable business strategies, financial calculations, and Chinese market specifics
+1. **Cẩm nang kiếm tiền từ nghề tay trái cho lập trình viên** (`cam-nang-kiem-tien-nghe-phu/`)
+   - Hướng dẫn thực tế giúp lập trình viên kiếm tiền từ kỹ năng chuyên môn
+   - Tập trung vào các chiến lược kinh doanh có thể áp dụng, cách tính toán tài chính và những đặc thù của thị trường Trung Quốc
 
-2. **创业者早期的烦恼树洞** (Early-Stage Founder's Q&A)
-   - 39 chapters covering startup fundamentals
-   - Topics include: PMF, funding rounds, equity, compliance, metrics (MAU, ARR, LTV/CAC)
-   - Q&A format with user questions and detailed responses
+2. **Tâm sự khởi nghiệp giai đoạn đầu** (`tam-su-khoi-nghiep/`)
+   - Các chủ đề gồm: PMF, các vòng gọi vốn, cổ phần, tuân thủ và các chỉ số (MAU, ARR, LTV/CAC)
+   - Trình bày theo dạng hỏi đáp, gồm câu hỏi của người dùng và câu trả lời chi tiết
 
-## Content Writing Philosophy
+## Triết lý viết nội dung
 
-### Agent Configuration (.prompt/ directory)
+### Cấu hình tác nhân (thư mục .prompt/)
 
-The repository uses a specialized content generation framework defined in:
+Kho lưu trữ sử dụng một bộ khung chuyên biệt để tạo nội dung, được định nghĩa trong:
 
-- **.prompt/agent.md** - Defines the "Side Hustle Architect" persona
-  - Role: Technical entrepreneur with 10 years experience
-  - Mission: Transform "technical thinking" into "business thinking"
-  - Tone: Direct, data-driven, structured (no fluff or motivational language)
+- **.prompt/agent.md** - Xác định vai trò “Kiến trúc sư nghề tay trái”
+  - Vai trò: Nhà khởi nghiệp có nền tảng kỹ thuật và 10 năm kinh nghiệm
+  - Sứ mệnh: Chuyển “tư duy kỹ thuật” thành “tư duy kinh doanh”
+  - Giọng văn: Thẳng thắn, dựa trên số liệu, có cấu trúc (không viết lan man hay dùng lời lẽ cổ vũ)
 
-- **.prompt/skill.md** - Five content generation skills:
-  1. `generate_business_ledger` - Financial calculations (startup costs, CAC, margins, ROI)
-  2. `define_mvp_strategy` - Minimum viable product guidance
-  3. `china_local_traffic_hacking` - Chinese platform marketing (WeChat, Douyin, Xiaohongshu, Xianyu)
-  4. `risk_assessment` - Legal, platform, and delivery risks
-  5. `case_study_simulation` - Realistic programmer success stories
+- **.prompt/skill.md** - Năm kỹ năng tạo nội dung:
+  1. `generate_business_ledger` - Tính toán tài chính (chi phí khởi sự, CAC, biên lợi nhuận, ROI)
+  2. `define_mvp_strategy` - Hướng dẫn xây dựng sản phẩm khả dụng tối thiểu
+  3. `china_local_traffic_hacking` - Tiếp thị trên các nền tảng Trung Quốc (WeChat, Douyin, Xiaohongshu, Xianyu)
+  4. `risk_assessment` - Đánh giá rủi ro về pháp lý, nền tảng và khâu cung cấp sản phẩm, dịch vụ
+  5. `case_study_simulation` - Mô phỏng các câu chuyện thành công sát thực tế của lập trình viên
 
-### Content Requirements
+### Yêu cầu về nội dung
 
-When creating or updating chapters in 程序员的副业赚钱宝典:
+Khi viết mới hoặc cập nhật các chương trong `cam-nang-kiem-tien-nghe-phu/`:
 
-1. **Financial Specificity**
-   - Include concrete numbers: pricing (¥), costs, profit margins, payback periods
-   - Calculate: CAC (Customer Acquisition Cost), LTV (Lifetime Value), ROI
-   - Provide monthly revenue estimates for individual and team scenarios
+1. **Số liệu tài chính cụ thể**
+   - Đưa ra số liệu cụ thể: giá bán (¥), chi phí, biên lợi nhuận và thời gian hoàn vốn
+   - Tính CAC (chi phí thu hút khách hàng), LTV (giá trị vòng đời khách hàng) và ROI (tỷ suất hoàn vốn đầu tư)
+   - Ước tính doanh thu hằng tháng cho cả trường hợp làm một mình và làm theo nhóm
 
-2. **Chinese Market Focus**
-   - Reference platforms: 微信, 抖音, 快手, 小红书, 闲鱼, 淘宝, 1688, 知识星球
-   - Avoid generic international advice
-   - Consider Chinese regulations and compliance
+2. **Tập trung vào thị trường Trung Quốc**
+   - Đề cập đến các nền tảng: WeChat, Douyin, Kuaishou, Xiaohongshu, Xianyu, Taobao, 1688, Zhishi Xingqiu
+   - Tránh đưa ra lời khuyên chung chung cho thị trường quốc tế
+   - Xem xét các quy định và yêu cầu tuân thủ tại Trung Quốc
 
-3. **Actionable SOP Format**
-   - Step-by-step instructions (like code documentation)
-   - Avoid vague advice like "improve yourself" or "broaden horizons"
-   - Focus on: money, traffic, conversion, delivery
+3. **Trình bày theo quy trình thao tác chuẩn (SOP) có thể áp dụng**
+   - Hướng dẫn từng bước (như tài liệu hướng dẫn mã nguồn)
+   - Tránh những lời khuyên mơ hồ như “hoàn thiện bản thân” hay “mở rộng tầm nhìn”
+   - Tập trung vào: tiền, lưu lượng truy cập, chuyển đổi và khâu cung cấp sản phẩm, dịch vụ
 
-4. **Business Metrics**
-   - Include: 定价 (pricing), 投入成本 (investment), 回本周期 (payback period)
-   - 利润率 (profit margin), 毛利率 (gross margin)
-   - 北极星指标 (North Star Metric), KPI, OKR where relevant
+4. **Chỉ số kinh doanh**
+   - Nêu rõ: định giá, chi phí đầu tư và thời gian hoàn vốn
+   - Tỷ suất lợi nhuận, biên lợi nhuận gộp
+   - Chỉ số Sao Bắc Đẩu, KPI, OKR khi phù hợp
 
-5. **Compliance**
-   - Only legal side hustles
-   - Flag gray-area activities (web scraping personal data, game cheats)
-   - Highlight regulatory red lines
+5. **Tuân thủ**
+   - Chỉ đề cập đến các công việc làm thêm hợp pháp
+   - Cảnh báo về các hoạt động nằm trong vùng xám (thu thập dữ liệu cá nhân từ web, gian lận trong trò chơi)
+   - Nêu rõ những giới hạn không được vượt qua theo quy định
 
-## Automation
+## Tự động hóa
 
 ### GitHub Actions
 
-- **Workflow**: `.github/workflows/task.yml`
-  - Runs daily at 23:30 UTC (cron: "30 23 * * *")
-  - Updates `DATA_UPDATE.md` with current timestamp
-  - Auto-commits and pushes to main branch
+- **Quy trình tự động**: `.github/workflows/task.yml`
+  - Chạy hằng ngày lúc 23:30 UTC (cron: "30 23 * * *")
+  - Cập nhật `DATA_UPDATE.md` bằng dấu thời gian hiện tại
+  - Tự động tạo commit và đẩy lên nhánh chính
 
-## Git Workflow
+## Quy trình làm việc với Git
 
-- **Main branch**: `main`
-- **Current status**: Modified `.gitignore`
-- **Commit style**: Descriptive messages in Chinese or English
+- **Nhánh chính**: `main`
+- **Cách viết thông điệp commit**: Mô tả rõ thay đổi bằng tiếng Trung hoặc tiếng Anh
 
-## File Naming Conventions
+## Quy ước đặt tên tệp
 
-- Chapter files: `ch####.md` (zero-padded 4 digits)
-- Range: ch0001.md to ch0425.md (程序员的副业赚钱宝典)
-- Range: ch0001.md to ch0039.md (创业者早期的烦恼树洞)
+- Giữ nguyên mã chương và tên tệp từ bản gốc: `ch####.md`, kể cả các tệp có hậu tố `-f` và các khoảng trống trong dãy số.
 
-## Content Update Workflow
+## Quy trình cập nhật nội dung
 
-When updating chapters (as mentioned in mm-README.md):
+Khi cập nhật các chương (như đã nêu trong mm-README.md):
 
-1. Read `.prompt/agent.md` and `.prompt/skill.md` for persona and skills
-2. Target chapters: ch0374.md onwards
-3. Enhance with:
-   - More operational details
-   - Chinese market context
-   - Specific metrics (pricing, costs, cycles, margins, KPIs)
-   - Realistic, non-exaggerated content
-4. Apply all five skills from skill.md to each chapter
+1. Đọc `.prompt/agent.md` và `.prompt/skill.md` để nắm vai trò và các kỹ năng
+2. Các chương cần cập nhật: từ ch0374.md trở đi
+3. Bổ sung:
+   - Thêm chi tiết về cách triển khai
+   - Bối cảnh thị trường Trung Quốc
+   - Chỉ số cụ thể (giá bán, chi phí, chu kỳ, biên lợi nhuận, KPI)
+   - Nội dung sát thực tế, không phóng đại
+4. Áp dụng cả năm kỹ năng trong skill.md cho từng chương
 
-## Repository Purpose
+## Mục đích của kho lưu trữ
 
-This is a **content contribution platform** where users can:
-- Submit AI money-making case studies via GitHub issues
-- Share articles, websites, blogs, tweets about AI monetization
-- Access curated resources for indie hackers and developers
+Đây là một **nền tảng đóng góp nội dung**, nơi người dùng có thể:
+- Gửi các nghiên cứu tình huống về kiếm tiền với AI qua mục Issues trên GitHub
+- Chia sẻ bài viết, trang web, blog và tweet về cách kiếm tiền với AI
+- Truy cập các tài nguyên chọn lọc dành cho những người tự xây dựng sản phẩm và các nhà phát triển
 
-Related resources linked in README:
-- 跨境出海技术栈 (Cross-border tech stack)
-- AI搞钱原则手册 (AI money-making principles)
-- 构建你自己的X (Build your own X)
-- 1000个中国独立开发者项目 (1000 Chinese indie developer projects)
+Các tài nguyên liên quan được dẫn liên kết trong README:
+- Bộ công nghệ phục vụ việc mở rộng ra thị trường nước ngoài
+- Cẩm nang nguyên tắc kiếm tiền với AI
+- Tự xây dựng X của bạn
+- 1000 dự án của các nhà phát triển độc lập Trung Quốc
