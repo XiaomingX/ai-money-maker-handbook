@@ -1,129 +1,124 @@
-# Bảo tàng các cách kiếm tiền từ việc làm thêm
+# 兼职赚钱方案博物馆
 
-Bản tiếng Việt · [English](README_en.md) · [Tiếng Nhật](README_jp.md) · [Tiếng Hàn](README_kr.md)
+## 贡献方式
+欢迎大家贡献关于使用AI赚钱的案例，包括文章、网站、博客、推文等。
+## 贡献方法
+ - 欢迎投稿，推荐或自荐文章/软件/资源，请[提交 issue](https://github.com/XiaomingX/ai-money-maker-handbook/issues/new) 。
+## AI副业赚钱资讯合集
+这是一个关于AI副业赚钱方法、工具和平台的合集，希望帮助大家在AI时代利用智能技术赚取工作之余的额外收入。
+## 如何开始副业最稳妥
+### 四条建议
+- **做内容搞流量**：通过搞流量找到需要产品的用户，与别人合作促成交易。
+- **卖铲子而非挖金子**：挖金子风险大，卖工具更容易。
+- **不想花钱就花时间**：通过时间不断试错找到赚钱的方法。
+- **做资产而不是卖时间**：积累可以持续收益的资产，而不是一次性卖时间。
+### 一条策略
+自媒体流量是当下用AI做副业的最亲民路径。
+## 常用资源清单
+🌍 [跨境出海技术栈](https://github.com/XiaomingX/indie-hacker-tools-plus)
 
-- [Cẩm nang kiếm tiền từ nghề tay trái cho lập trình viên](cam-nang-kiem-tien-nghe-phu/) — bắt đầu từ [lời nói đầu](cam-nang-kiem-tien-nghe-phu/ch0001.md).
-- [Tâm sự khởi nghiệp giai đoạn đầu](tam-su-khoi-nghiep/) — đọc [bài hỏi đáp đầu tiên](tam-su-khoi-nghiep/ch0001.md) hoặc xem [tài nguyên khởi nghiệp](tam-su-khoi-nghiep/README.md).
+🤖 [AI搞钱原则手册](https://github.com/XiaomingX/ai-money-maker-handbook)
 
-## Cách đóng góp
-Hoan nghênh mọi người chia sẻ các trường hợp ứng dụng AI để kiếm tiền, dưới dạng bài viết, trang web, blog, bài đăng trên mạng xã hội, v.v.
-## Gửi nội dung đóng góp
- - Hoan nghênh bạn gửi bài, giới thiệu bài viết/phần mềm/tài nguyên của người khác hoặc của chính mình. Vui lòng [tạo issue](https://github.com/XiaomingX/ai-money-maker-handbook/issues/new).
-## Tổng hợp thông tin về cách kiếm thêm thu nhập với AI
-Đây là bộ sưu tập các phương pháp, công cụ và nền tảng kiếm thêm thu nhập bằng AI, với mong muốn giúp mọi người tận dụng công nghệ thông minh để có thêm thu nhập ngoài công việc chính trong thời đại AI.
-## Cách bắt đầu công việc tay trái ít rủi ro nhất
-### Bốn lời khuyên
-- **Làm nội dung để thu hút lượt truy cập**: Dùng lượng truy cập để tìm những người có nhu cầu về sản phẩm, rồi hợp tác với người khác để chốt giao dịch.
-- **Bán xẻng thay vì đào vàng**: Đào vàng có nhiều rủi ro, bán công cụ thì dễ hơn.
-- **Không muốn bỏ tiền thì bỏ thời gian**: Dành thời gian thử và sửa sai để tìm ra cách kiếm tiền.
-- **Xây dựng tài sản thay vì bán thời gian**: Tích lũy tài sản có thể mang lại thu nhập lâu dài, thay vì bán thời gian để chỉ được trả tiền một lần.
-### Một chiến lược
-Thu hút người xem qua các kênh nội dung cá nhân là cách dễ tiếp cận nhất để làm thêm bằng AI hiện nay.
-## Danh sách tài nguyên thường dùng
-🌍 [Bộ công nghệ phục vụ việc mở rộng ra thị trường quốc tế](https://github.com/XiaomingX/indie-hacker-tools-plus)
+🛠️ [构建你自己的X](https://github.com/XiaomingX/build-your-own-xxx)
 
-🤖 [Sổ tay nguyên tắc kiếm tiền bằng AI](https://github.com/XiaomingX/ai-money-maker-handbook)
+📋 [1000个中国独立开发者项目](https://github.com/XiaomingX/1000-chinese-independent-developer-plus)
 
-🛠️ [Tự xây dựng X của riêng bạn](https://github.com/XiaomingX/build-your-own-xxx)
+📋 [100k-us-domains:ai导航站点数据集](https://github.com/XiaomingX/100k-us-domains)
 
-📋 [1000 dự án của các nhà phát triển độc lập Trung Quốc](https://github.com/XiaomingX/1000-chinese-independent-developer-plus)
+🧠 [世界上覆盖最全的优秀Qwen提示语大全](https://github.com/XiaomingX/awesome-qwen-prompt-insight)
 
-📋 [100k-us-domains: Bộ dữ liệu cho trang danh mục công cụ AI](https://github.com/XiaomingX/100k-us-domains)
+# 写给 0-1 岁的初创公司合伙人 系列文章汇总
+1. [什么是 MAU 指标，什么是 ARR、PMF](https://blog.csdn.net/2408_89348881/article/details/154359112)
+2. [可转债和可转换优先股区别](https://juejin.cn/post/7569810118169690127)
+3. [新型融资工具 SAFE 的定义和方案](https://juejin.cn/post/7570184234070573056)
+4. [出海产品运营的推广渠道](https://juejin.cn/post/7569960869959417902)
+5. [应用发布上线启动前的自查清单](https://juejin.cn/post/7570213477949636660)
+6. [出海常用技术栈组合](https://juejin.cn/post/7570341520550969359)
+7. [一文看懂：天使轮、A 轮、B 轮… 创业公司的融资轮次到底是啥？](https://juejin.cn/post/7571734313923231778)
+8. [LTV/CAC ＞ 3？详解单位经济模型的健康度](https://blog.csdn.net/2408_89348881/article/details/155064714)
+9. [定价权的艺术 —— 从成本加成到价值定价](https://blog.csdn.net/2408_89348881/article/details/155064842)
+10. [股权激励（ESOP）设计的陷阱与 “三个篮子” 理论](https://juejin.cn/spost/7574725286529335347)
+11. [VIE 架构（可变利益实体）的红线与红利](https://juejin.cn/post/7574382900860190747)
+12. [烧钱率（Burn Rate）与 “死亡谷” 的现金流规划](https://blog.csdn.net/2408_89348881/article/details/155064274)
+13. [网络效应与规模效应的区别 —— 为何有些 SaaS 无法指数增长](https://blog.csdn.net/2408_89348881/article/details/155064361)
+14. [PLG（产品驱动增长）与 SLG（销售驱动增长）的组织基因差异](https://blog.csdn.net/2408_89348881/article/details/155064459)
+15. [留存率（Retention）—— 比拉新更重要的 “复利” 指标](https://blog.csdn.net/2408_89348881/article/details/155064587)
+16. [GDPR 与 CCPA—— 出海合规的 “核按钮”](https://juejin.cn/post/7574625040659529778)
+17. [创始人协议与动态股权分配（Dynamic Equity Split）](https://juejin.cn/post/7574568258802139163)
+18. [ODI（境外直接投资）备案与资金出境合规路径](https://juejin.cn/post/7574600119749885962)
+19. [董事会的博弈——如何管理你的投资人](https://blog.csdn.net/2408_89348881/article/details/155096399)
+20. [反稀释条款与估值下调融资（Down Round）的生存指南](https://blog.csdn.net/2408_89348881/article/details/155096690)
+21. [全球支付通道对比——Stripe, PayPal与本地化钱包的费率陷阱](https://blog.csdn.net/2408_89348881/article/details/155094962)
+22. [知识产权（IP）布局 —— 商标、专利与开源协议的风险](https://juejin.cn/post/7574620713228075059)
+23. [尽职调查（Due Diligence）清单 ——VC 到底在查什么？](https://juejin.cn/post/7574568258802122779)
+24. [逆向思考法——预演你的公司是如何倒闭的](https://blog.csdn.net/2408_89348881/article/details/155096946)
+25. [能力圈边界 —— 什么时候该转型，什么时候该坚持](https://juejin.cn/post/7574620713227829299)
+26. [招聘中的 “护城河”—— 如何识别雇佣兵与传教士](https://juejin.cn/post/7574600119749738506)
+27. [并购（M&A）与 IPO—— 退出的逻辑与时机选择](https://juejin.cn/post/7574600119749754890)
+28. [品牌资产 —— 在算法推荐时代重构用户心智](https://juejin.cn/post/7574382900860485659)
+29. [跨文化管理的熵增 —— 如何管理不同时区的团队](https://juejin.cn/post/7574625040659660850)
+30. [复盘与决策日志 —— 如何避免认知偏差（Bias）](https://juejin.cn/post/7574382925762215974)
+31. [长期贪婪 —— 建立基于诚信的商业声誉](https://juejin.cn/post/7574584245152399411)
 
-🧠 [Tuyển tập câu lệnh hay dành cho Qwen đầy đủ nhất thế giới](https://github.com/XiaomingX/awesome-qwen-prompt-insight)
+# 程序员的副业赚钱宝典 系列文章汇总
+1. [第443章：搭建 AI 辅助图文创作工具赚订阅费](程序员的副业赚钱宝典/ch0443.md)
+2. [第444章：代客安装 OpenClaw 与 Claude Code 赚取服务费](程序员的副业赚钱宝典/ch0444.md)
+3. [第445章：搭建出海货运代理网站赚取利差与服务费](程序员的副业赚钱宝典/ch0445.md)
+4. [第446章：利用 Agent 接入海外广告 API 赚取高额佣金](程序员的副业赚钱宝典/ch0446.md)
 
-# Tổng hợp loạt bài gửi các đồng sáng lập startup 0-1 tuổi
-1. [Chỉ số MAU là gì? ARR và PMF là gì?](https://blog.csdn.net/2408_89348881/article/details/154359112)
-2. [Sự khác nhau giữa trái phiếu chuyển đổi và cổ phiếu ưu đãi chuyển đổi](https://juejin.cn/post/7569810118169690127)
-3. [SAFE: Định nghĩa và cách áp dụng công cụ gọi vốn mới](https://juejin.cn/post/7570184234070573056)
-4. [Các kênh quảng bá sản phẩm tại thị trường nước ngoài](https://juejin.cn/post/7569960869959417902)
-5. [Danh sách tự kiểm tra trước khi phát hành ứng dụng](https://juejin.cn/post/7570213477949636660)
-6. [Các bộ công nghệ thường dùng khi mở rộng ra thị trường quốc tế](https://juejin.cn/post/7570341520550969359)
-7. [Hiểu ngay trong một bài: Vòng thiên thần, vòng A, vòng B… Các vòng gọi vốn của startup thực chất là gì?](https://juejin.cn/post/7571734313923231778)
-8. [LTV/CAC ＞ 3? Phân tích chi tiết sức khỏe của mô hình kinh tế đơn vị](https://blog.csdn.net/2408_89348881/article/details/155064714)
-9. [Nghệ thuật nắm quyền định giá — từ định giá cộng thêm vào chi phí đến định giá theo giá trị](https://blog.csdn.net/2408_89348881/article/details/155064842)
-10. [Những cạm bẫy khi thiết kế chương trình khuyến khích bằng cổ phần (ESOP) và lý thuyết “ba chiếc giỏ”](https://juejin.cn/spost/7574725286529335347)
-11. [Cấu trúc VIE (thực thể có lợi ích biến đổi): Giới hạn không được vượt qua và lợi ích](https://juejin.cn/post/7574382900860190747)
-12. [Tốc độ đốt tiền (Burn Rate) và lập kế hoạch dòng tiền trong “thung lũng tử thần”](https://blog.csdn.net/2408_89348881/article/details/155064274)
-13. [Phân biệt hiệu ứng mạng lưới và hiệu ứng quy mô — vì sao một số SaaS không thể tăng trưởng theo cấp số nhân](https://blog.csdn.net/2408_89348881/article/details/155064361)
-14. [PLG (tăng trưởng dựa vào sản phẩm) và SLG (tăng trưởng dựa vào bán hàng) khác nhau thế nào về bản chất tổ chức?](https://blog.csdn.net/2408_89348881/article/details/155064459)
-15. [Tỷ lệ giữ chân (Retention) — chỉ số tạo hiệu ứng “lãi kép”, quan trọng hơn việc thu hút người dùng mới](https://blog.csdn.net/2408_89348881/article/details/155064587)
-16. [GDPR và CCPA — “nút bấm hạt nhân” trong tuân thủ pháp lý khi mở rộng ra nước ngoài](https://juejin.cn/post/7574625040659529778)
-17. [Thỏa thuận giữa các nhà sáng lập và phân chia cổ phần linh hoạt (Dynamic Equity Split)](https://juejin.cn/post/7574568258802139163)
-18. [Đăng ký đầu tư trực tiếp ra nước ngoài (ODI) và quy trình chuyển vốn ra nước ngoài đúng quy định](https://juejin.cn/post/7574600119749885962)
-19. [Cuộc đấu trí trong hội đồng quản trị — cách quản lý các nhà đầu tư của bạn](https://blog.csdn.net/2408_89348881/article/details/155096399)
-20. [Điều khoản chống pha loãng và cẩm nang sống sót qua vòng gọi vốn có định giá thấp hơn (Down Round)](https://blog.csdn.net/2408_89348881/article/details/155096690)
-21. [So sánh các kênh thanh toán toàn cầu — bẫy phí của Stripe, PayPal và ví điện tử địa phương](https://blog.csdn.net/2408_89348881/article/details/155094962)
-22. [Chiến lược sở hữu trí tuệ (IP) — rủi ro liên quan đến nhãn hiệu, bằng sáng chế và giấy phép mã nguồn mở](https://juejin.cn/post/7574620713228075059)
-23. [Danh sách kiểm tra thẩm định (Due Diligence) — các quỹ VC thực sự kiểm tra những gì?](https://juejin.cn/post/7574568258802122779)
-24. [Tư duy ngược — diễn tập trước kịch bản công ty của bạn phá sản](https://blog.csdn.net/2408_89348881/article/details/155096946)
-25. [Ranh giới của vòng tròn năng lực — khi nào nên chuyển hướng, khi nào nên kiên trì?](https://juejin.cn/post/7574620713227829299)
-26. [“Hào phòng thủ” trong tuyển dụng — cách phân biệt người làm thuê vì tiền và người tin vào sứ mệnh](https://juejin.cn/post/7574600119749738506)
-27. [Mua bán và sáp nhập (M&A) và IPO — nguyên tắc thoái vốn và cách chọn thời điểm](https://juejin.cn/post/7574600119749754890)
-28. [Tài sản thương hiệu — định hình lại nhận thức của người dùng trong thời đại thuật toán đề xuất](https://juejin.cn/post/7574382900860485659)
-29. [Entropy gia tăng trong quản lý đa văn hóa — cách quản lý các đội ngũ ở nhiều múi giờ](https://juejin.cn/post/7574625040659660850)
-30. [Nhìn lại công việc và ghi nhật ký quyết định — cách tránh thiên kiến nhận thức (Bias)](https://juejin.cn/post/7574382925762215974)
-31. [Tham lam dài hạn — xây dựng uy tín kinh doanh dựa trên sự trung thực](https://juejin.cn/post/7574584245152399411)
-
-# Tổng hợp loạt bài cẩm nang kiếm thêm thu nhập cho lập trình viên
-1. [Chương 443: Xây dựng công cụ dùng AI để hỗ trợ sáng tạo nội dung chữ và hình ảnh, thu phí thuê bao](cam-nang-kiem-tien-nghe-phu/ch0443.md)
-2. [Chương 444: Cài đặt OpenClaw và Claude Code cho khách để thu phí dịch vụ](cam-nang-kiem-tien-nghe-phu/ch0444.md)
-3. [Chương 445: Xây dựng website đại lý giao nhận hàng hóa quốc tế để hưởng chênh lệch giá và thu phí dịch vụ](cam-nang-kiem-tien-nghe-phu/ch0445.md)
-4. [Chương 446: Dùng tác nhân AI kết nối với API quảng cáo ở nước ngoài để hưởng hoa hồng cao](cam-nang-kiem-tien-nghe-phu/ch0446.md)
-
-## Chia sẻ ý tưởng kiếm tiền bằng công nghệ AI
-### Một số góc nhìn về kiếm tiền bằng công nghệ
-- **Làm sản phẩm chuyên biệt thay vì xây nền tảng**: Tập trung vào một lĩnh vực cụ thể dễ tạo khác biệt hơn xây một nền tảng đa năng.
-- **Thuận theo bản tính con người**: Làm những thứ phù hợp với sở thích tự nhiên của con người, chẳng hạn như sáng tác tiểu thuyết, thay vì làm nội dung giáo dục đi ngược lại những sở thích đó.
-- **Bắt đầu từ nhu cầu nhỏ**: Giải quyết nhu cầu nhỏ nhất trước, chẳng hạn như bắt đầu bằng dịch vụ API cho Midjourney.
-- **Mở mã nguồn để thu hút lượt truy cập**: Mở mã nguồn có thể mang lại nhiều nguồn lực hơn và giúp bạn được cộng đồng công nhận.
-- **Hướng đến thị trường nước ngoài**: Khách hàng ở thị trường nước ngoài có khả năng chi trả cao hơn, còn các quy định kiểm duyệt thì ít hạn chế hơn.
-- **Kiếm tiền từ người có tiền**: Người có tiền và người muốn kiếm tiền thường sẵn sàng chi trả hơn.
-- **Xác định rõ mục tiêu**: Khi hiểu người dùng là ai, sản phẩm có chức năng và điểm bán hàng gì, người dùng tập trung ở đâu, việc quảng bá sẽ trở nên đơn giản hơn.
-- **Quy trình làm việc tự động bằng AI**: Thiết kế quy trình tự động hóa công việc văn phòng dựa trên tác nhân AI theo nhu cầu của doanh nghiệp (như rút gọn báo cáo, tự động lập báo cáo tuần).
-- **Phát triển tiện ích và mẫu**: Phát triển tiện ích AI chuyên biệt cho các nền tảng low-code hoặc nền tảng thương mại điện tử (Shopify/WP).
-- **Cung cấp công cụ dưới dạng SaaS**: Xây dựng công cụ AI tăng năng suất để giải quyết những vướng mắc cụ thể trong phát triển phần mềm (như rà soát mã nguồn, mô phỏng API).
-### Những cách kiếm tiền bằng công nghệ đã được kiểm chứng
-1. **Website làm lớp giao diện cho dịch vụ có sẵn**: Ví dụ, xây dựng website làm giao diện cho GPT rồi bán dịch vụ triển khai riêng.
-2. **Tổng hợp API**: Tập hợp nhiều loại API AI để lập trình viên có thể gọi API nhanh chóng.
-3. **Website bán tài khoản tự động**: Tự động bán tài khoản AI để đơn giản hóa quá trình giao dịch.
-4. **Công cụ AI chuyên biệt**: Làm công cụ AI cho một nhu cầu cụ thể, chẳng hạn như dùng AI để viết luận văn.
-5. **Huấn luyện mô hình**: Huấn luyện mô hình AI cho khách hàng, nhưng yêu cầu về kết quả khá cao.
-6. **SaaS chuyên ngành**: Dùng AI để giải quyết vấn đề trong quy trình của từng ngành (như soạn văn bản pháp lý, quản lý hồ sơ bệnh án).
-## Chia sẻ ý tưởng kiếm tiền từ kênh nội dung cá nhân bằng AI
-### Kiếm tiền từ video có kịch bản do AI tạo
-- **Truyện tranh minh họa**: Dùng AI làm truyện rồi đăng để thu hút người xem.
-- **Video người ảo dẫn chuyện**: Dùng AI tạo nhân vật ảo để dẫn chuyện trong video.
-- **Bài đăng truyện tranh chuyển thể từ tiểu thuyết**: Dùng AI chuyển tiểu thuyết thành truyện tranh để đăng.
-- **Video kể lại cốt truyện phim**: Dùng AI tạo video kể lại nội dung phim để sản xuất nội dung nhanh hơn.
-### Kiếm tiền từ hiệu ứng biến đổi video
-- **Đa vũ trụ trong chớp mắt**: Làm video có hiệu ứng chuyển cảnh bắt mắt để thu hút người xem.
-- **Video các cô gái nhảy sôi động**: Thêm hiệu ứng chuyển động để nội dung hấp dẫn hơn.
-- **Xuyên cảnh vô hạn với hiệu ứng phóng to & thu nhỏ khung hình**: Tạo video có hiệu ứng hình ảnh độc đáo.
-### Dịch & đăng lại video
-- **Đăng lại video**: Dùng công cụ AI để dịch và đăng lại video nước ngoài, qua đó mở rộng đối tượng người xem.
-### Kiếm thêm thu nhập từ hình ảnh AI
-- **Ảnh đại diện cá nhân**: Dùng AI tạo và bán ảnh đại diện theo yêu cầu.
-- **Hình nền máy tính**: Tạo hình nền rồi kiếm tiền qua nhiều kênh.
-- **Thay trang phục cho người mẫu**: Dùng AI tạo hình ảnh người mẫu trong nhiều bộ trang phục khác nhau.
-- **Quảng cáo sản phẩm**: Tạo hình ảnh quảng cáo sản phẩm để giảm chi phí tiếp thị.
-- **Sách tranh thiếu nhi**: Làm sách tranh thiếu nhi do AI minh họa để đáp ứng nhu cầu của các gia đình.
-- **Bộ ảnh biểu cảm**: Tạo hàng loạt bộ ảnh biểu cảm để có thu nhập thụ động.
-- **Nội thất & cải tạo nhà**: Tạo ảnh phối cảnh nội thất để khách hàng dễ lựa chọn.
-- **Thiết kế logo**: Tạo nhanh logo thương hiệu theo nhu cầu của các đơn vị kinh doanh.
-- **Phục chế ảnh**: Dùng AI phục chế ảnh cũ để cung cấp dịch vụ theo yêu cầu.
-### Kiếm thêm thu nhập từ viết nội dung bằng AI
-- **Bài đăng trên các kênh truyền thông mới**: Dùng AI soạn nội dung để tăng năng suất sáng tạo.
-- **Viết thuê luận văn bằng AI**: Hỗ trợ biên tập và soạn thảo nội dung học thuật.
-- **Viết kịch bản tiểu thuyết bằng AI**: Dùng AI tạo kịch bản để nâng cao chất lượng nội dung.
-- **Chỉnh sửa CV bằng AI**: Dùng AI tạo CV có sức cạnh tranh để hỗ trợ người tìm việc.
-### Kiếm thêm thu nhập từ âm thanh AI
-- **Sao chép giọng nói bằng AI**: Dùng AI sao chép giọng nói để tạo nội dung âm thanh theo yêu cầu.
-- **Nhạc AI**: Dùng AI sáng tác và cung cấp nhạc không vướng bản quyền.
-### Phát trực tiếp bằng AI
-- **Phát trực tiếp quầy hàng không người trực**: Dùng AI để phát trực tiếp mà không cần người đứng sóng, giúp giảm chi phí nhân công.
-- **Phát trực tiếp với nhân vật ảo**: Tạo nhân vật ảo để phát trực tiếp, giúp nội dung thú vị hơn.
-### Thêm ý tưởng làm việc tay trái
-- **Xuất bản có AI hỗ trợ**: Dùng AI viết tiểu thuyết hoặc làm sách tranh rồi kiếm đô la Mỹ trên nền tảng Amazon KDP.
-- **Phân phối dữ liệu thị trường ngách**: Bán các gói dữ liệu chuyên ngành có giá trị cao do AI tổng hợp (như danh sách người có ảnh hưởng, dữ liệu chọn sản phẩm).
-- **Tư vấn về AI**: Tư vấn giải pháp và triển khai công cụ AI để giúp các doanh nghiệp truyền thống giảm chi phí và nâng cao hiệu quả.
+## AI技术赚钱思路分享
+### 技术赚钱的一些认知
+- **做垂类而非平台**：聚焦特定领域，比做一个通用平台更容易脱颖而出。
+- **顺应人性**：做顺应人性的事情，如小说创作，而非逆人性的教育内容。
+- **从小切入**：从最小的需求切入，如先做Midjourney的API服务。
+- **开源赚流量**：开源可以为你带来更多资源和公共认同。
+- **做国外市场**：国外市场付费能力更强，审核限制较少。
+- **赚有钱人的钱**：有钱人和想赚钱的人付费意愿更高。
+- **目标明确**：了解用户、功能、卖点、用户聚集地后，推广会变得简单。
+- **AI 自动化工作流**：为企业定制基于 Agent 的办公自动化流程（如精简报表、自动周报）。
+- **插件与模板开发**：为低代码平台或电商平台（Shopify/WP）开发垂类 AI 插件。
+- **SaaS 化工具**：针对特定开发痛点（如代码审查、API 模拟）的 AI 生产力工具。
+### 已验证的技术赚钱方案
+1. **套壳站**：如GPT套壳站，制作站点并出售私有化部署。
+2. **API聚合**：聚合各类AI API，帮助开发者快速调用。
+3. **发卡站**：自动售卖AI账号，简化交易流程。
+4. **聚焦AI工具**：针对特定需求的AI工具，如AI写论文。
+5. **模型训练**：为客户做AI模型训练，但效果要求较高。
+6. **行业垂直 SaaS**：利用 AI 解决特定行业流程问题（如律师文书、医疗记录）。
+## AI自媒体赚钱思路分享
+### ai脚本视频赚钱
+- **图片绘本故事**：用AI制作故事，发布吸引流量。
+- **虚拟人口播**：使用AI生成虚拟人进行口播视频。
+- **小说漫画推文**：将小说转为漫画，通过AI实现内容创作。
+- **电影剧情解说**：用AI生成电影解说视频，快速制作内容。
+### 视频变幻赚钱
+- **瞬息全宇宙**：制作炫酷转场动画视频，吸引观众。
+- **热舞小姐姐**：通过动效制作增加内容吸引力。
+- **无限穿越放大&缩小景别**：制作视觉效果独特的视频内容。
+### 视频翻译&搬运
+- **视频搬运**：使用AI工具翻译和搬运国外视频，扩大受众。
+### AI图片赚钱副业
+- **个人头像**：用AI生成个性化头像，进行售卖。
+- **桌面壁纸**：制作壁纸图片并进行多渠道变现。
+- **模特换装**：通过AI生成不同的模特换装效果。
+- **商品广告**：制作商品广告图片，降低营销成本。
+- **儿童绘本**：制作AI绘制的儿童绘本，满足家庭需求。
+- **表情包**：批量生成表情包，获取被动收入。
+- **家具&装修**：生成家装效果图，方便客户选择。
+- **LOGO制作**：快速生成品牌LOGO，服务商家需求。
+- **照片修复**：用AI修复老照片，提供个性化服务。
+### AI文案赚钱副业
+- **新媒体推文**：用AI生成新媒体文案，提高创作效率。
+- **AI论文代写**：为学术写作提供润色和辅助撰写。
+- **AI小说编剧**：用AI生成剧本，提升内容创作质量。
+- **AI简历改写**：用AI生成竞争力强的简历，帮助求职。
+### AI音频赚钱副业
+- **AI声音克隆**：用AI克隆声音，制作个性化音频内容。
+- **AI音乐**：用AI生成音乐，提供免版权音乐创作。
+### AI直播
+- **无人货架直播**：利用AI进行无人直播，减少人工成本。
+- **虚拟人直播**：生成虚拟人形象进行直播，增加内容趣味性。
+### 更多副业思路
+- **AI 辅助出版**：利用 AI 撰写小说或绘本，在 Amazon KDP 平台赚取美金。
+- **利基数据分发**：售卖 AI 整理的高价值行业数据包（如红人清单、选品数据）。
+- **AI 咨询与顾问**：为传统企业提供 AI 降本增效的方案咨询与工具部署。
